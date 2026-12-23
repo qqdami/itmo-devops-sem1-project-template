@@ -1,0 +1,12 @@
+build/
+
+# Временные файлы tests.sh
+test_data.*
+response.zip
+
+# Ключи и локальные настройки не должны попадать в репозиторий
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.env
