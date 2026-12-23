@@ -99,5 +99,4 @@ curl -o response.zip http://localhost:8080/api/v0/prices
 
 ## Контакт
 
-Вопросы можно задать в [Issues](https://github.com/qqdami/itmo-devops-sem1-project-template/issues)
-или автору репозитория — [@qqdami](https://github.com/qqdami).
+По вопросам обращайтесь к автору репозитория — [@qqdami](https://github.com/qqdami).
